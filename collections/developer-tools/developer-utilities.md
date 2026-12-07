@@ -27,7 +27,7 @@ ripgrep searches the contents of files from the terminal. It respects `.gitignor
 
 ### Best For
 
-Developers who search a repository from the terminal, or whose editor already shells out to ripgrep.
+People who need to find words or patterns across many files in a project. It is especially useful when you want the same search to work in a terminal script or in an editor.
 
 ### Last Verified
 
