@@ -119,6 +119,32 @@ Developers exploring multi-agent systems who want an Apache-2.0 framework.
 ## Microsoft AutoGen
 
 - Official Website: https://microsoft.github.io/autogen/
+- Category: Agent Builders
+- Type: Library
+- Pricing: Free
+- License: MIT for the AutoGen code
+- Platforms: Windows, macOS, Linux
+- Documentation: https://microsoft.github.io/autogen/
+
+### Description
+
+Microsoft AutoGen is a framework for multi-agent applications. The project documentation and code help developers coordinate agents that talk to each other and use tools. Check the repository license files for the exact package you install, because the AutoGen ecosystem has more than one related project.
+
+### Key Features
+
+- Multi-agent orchestration examples
+- MIT-licensed AutoGen code
+- Docs and samples for developers
+- Related community forks exist, so verify the package you choose
+
+### Best For
+
+Developers following Microsoft's AutoGen docs who need a clear starting point for multi-agent apps.
+
+### Last Verified
+
+2026-12-07
+
 ## Pydantic AI
 
 - Official Website: https://pydantic.dev/pydantic-ai/
@@ -143,32 +169,6 @@ Pydantic AI is a Python framework for building applications where a language mod
 ### Best For
 
 Python developers who want an AI feature to call their own application code and return data in a predictable structure.
-
-### Last Verified
-
-2026-12-07
-
-- Category: Agent Builders
-- Type: Library
-- Pricing: Free
-- License: MIT for the AutoGen code
-- Platforms: Windows, macOS, Linux
-- Documentation: https://microsoft.github.io/autogen/
-
-### Description
-
-Microsoft AutoGen is a framework for multi-agent applications. The project documentation and code help developers coordinate agents that talk to each other and use tools. Check the repository license files for the exact package you install, because the AutoGen ecosystem has more than one related project.
-
-### Key Features
-
-- Multi-agent orchestration examples
-- MIT-licensed AutoGen code
-- Docs and samples for developers
-- Related community forks exist, so verify the package you choose
-
-### Best For
-
-Developers following Microsoft's AutoGen docs who need a clear starting point for multi-agent apps.
 
 ### Last Verified
 
