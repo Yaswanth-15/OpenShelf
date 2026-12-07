@@ -1,7 +1,9 @@
 name: Pre-PR resource validation
 
 on:
-  workflow_dispatch:
+  push:
+    branches:
+      - "contrib/**"
 
 permissions:
   contents: read
@@ -11,7 +13,7 @@ jobs:
     name: Full resource validator
     runs-on: ubuntu-latest
     steps:
-      - name: Check out selected branch
+      - name: Check out pushed contribution branch
         uses: actions/checkout@v4
       - name: Set up Python
         uses: actions/setup-python@v5
