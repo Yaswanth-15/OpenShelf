@@ -31,7 +31,7 @@ Developers who search a repository from the terminal, or whose editor already sh
 
 ### Last Verified
 
-2026-12-07
+2026-12-03
 
 ## jq
 
@@ -60,7 +60,7 @@ Developers who handle JSON in the shell and want a single tool for filtering it.
 
 ### Last Verified
 
-2026-12-03
+2026-12-07
 
 ## fzf
 
