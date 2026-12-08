@@ -9,7 +9,7 @@ Entries follow the [resource template](../../templates/resource-template.md). Na
 - Official Website: https://ollama.com/
 - Category: Local Models and Runtimes
 - Type: Desktop application
-- Pricing: Free
+- Pricing: Free for local use; paid plans for hosted cloud models
 - License: MIT for the Ollama software; each model keeps its own license
 - Platforms: Windows, macOS, Linux
 - Documentation: https://docs.ollama.com/
@@ -31,7 +31,7 @@ People who want to try local models without building a serving stack from scratc
 
 ### Last Verified
 
-2026-12-07
+2026-12-08
 ## LM Studio
 
 - Official Website: https://lmstudio.ai/
